@@ -1,0 +1,4 @@
+(# 本地覆盖配置，优先使用相对目录 'upload')
+upload:
+	path: upload
+

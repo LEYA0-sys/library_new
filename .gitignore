@@ -1,0 +1,28 @@
+# Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+*.settings/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Uploads (optional, but usually we don't commit uploads)
+upload/
+library/upload/
